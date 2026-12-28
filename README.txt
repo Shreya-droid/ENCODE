@@ -1,6 +1,15 @@
 ════════════════════════════════════════════════
 Written by: Shreya Sharma, PhD Student @IITR
 Email Address: shreya_s@bt.iitr.ac.in
+
+## About ENCODE
+
+This repository contains Python scripts for retrieving
+and processing ChIP-seq data from the ENCODE database.
+
+## Data Source
+
+ENCODE Portal: https://www.encodeproject.org/
 ════════════════════════════════════════════════
 
 ➤ README: Explaining the Code
